@@ -79,19 +79,27 @@ document.addEventListener('DOMContentLoaded', function() {
 
     const projects = [
         {
-            title: 'portifolio',
-            description: 'qazwsxedcrfvtgb yhnujmik,ol.pç',
-            technologies: ['HTML', 'CSS', 'JavaScript'],
-            liveLink: '',
-            codeLink: '#'
+            title: 'TriSegundo',
+            description: 'Projeto feito para o Segundo trimestre',
+            technologies: ['HTML', 'CSS'],
+            liveLink: 'https://sarinhaellen.github.io/triSegund/',
+            codeLink: 'https://github.com/SarinhaEllen/triSegund'
         },
         {
-            title: 'Site do portfólio',
-            description: 'Esse site de portfólio, tendo o template sido desenvolvido por Sam Bispo, para as aulas de Back-end.',
-            technologies: ['HTML', 'CSS', 'JavaScript'],
-            liveLink: '#',
-            codeLink: '#'
-        }
+            title: 'Cards Toggle',
+            description: 'Locais turisticos com um botão de passe funcional',
+            technologies: ['HTML', 'CSS'],
+            liveLink: 'https://sarinhaellen.github.io/cardsToggle/',
+            codeLink: 'https://github.com/SarinhaEllen/cardsToggle'
+        },
+         {
+            title: 'Cartões responsivos',
+            description: 'Avançando com o flex',
+            technologies: ['HTML', 'CSS'],
+            liveLink: 'https://sarinhaellen.github.io/cartoesResponsivo/',
+            codeLink: 'https://github.com/SarinhaEllen/cartoesResponsivo'
+        },
+        
     ];
 
     const projectsGrid = document.querySelector('.projects-grid');
